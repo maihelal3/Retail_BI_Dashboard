@@ -1,0 +1,32 @@
+# Retail Sales Executive BI Dashboard
+
+## Project Overview
+An interactive Business Intelligence dashboard built using Python, Streamlit, Pandas, and Plotly to analyze retail sales performance.
+
+## Dataset
+The project uses the Retail Sales Dataset.
+
+## Dashboard Features
+- Total Revenue
+- Total Transactions
+- Total Quantity Sold
+- Average Sales Amount
+- Monthly Sales Trend
+- Sales by Product Category
+- Sales by Gender
+- Interactive filters
+- Automated Business Insights
+- Download Filtered Data as CSV
+
+## Technologies Used
+- Python
+- Streamlit
+- Pandas
+- Plotly
+
+## How to Run
+1. Install the required packages:
+   pip install -r requirements.txt
+
+2. Run the dashboard:
+   streamlit run app.py
