@@ -30,3 +30,19 @@ The project uses the Retail Sales Dataset.
 
 2. Run the dashboard:
    streamlit run app.py
+
+## Live Dashboard
+
+You can access the deployed interactive dashboard here:
+
+[Retail BI Dashboard](https://retailbidashboard-ntkvgthcbx96l752qbqph3.streamlit.app/)
+
+## Business Recommendations
+
+1. Monitor monthly sales trends to identify high-performing and low-performing periods.
+2. Focus on the product categories generating the highest revenue to support better business decisions.
+3. Analyze sales by gender to better understand customer purchasing patterns.
+
+## Dataset Location
+
+The dataset is stored in the `data/` folder as `retail_sales_dataset.csv`.
