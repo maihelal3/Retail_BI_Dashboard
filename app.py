@@ -11,7 +11,7 @@ st.set_page_config(
 # Load dataset
 @st.cache_data
 def load_data():
-    df = pd.read_csv("retail_sales_dataset.csv")
+    df = pd.read_csv("data/retail_sales_dataset.csv")
     df["Date"] = pd.to_datetime(df["Date"], errors="coerce")
     df["Total Amount"] = pd.to_numeric(df["Total Amount"], errors="coerce")
     df["Quantity"] = pd.to_numeric(df["Quantity"], errors="coerce")
