@@ -46,14 +46,22 @@ You can access the deployed interactive dashboard here:
 ## Dataset Location
 
 The dataset is stored in the `data/` folder as `retail_sales_dataset.csv`.
-## Dashboard Screenshots
+## 📸 Dashboard Screenshots
 
-![Dashboard Screenshot 1](images/photo_2026-12-01_17-32-26.jpg)
+### Dashboard Overview
+![Dashboard](images/dashboard.png)
 
-![Dashboard Screenshot 2](images/photo_2026-12-01_17-33-18.jpg)
+### Screenshot 1
+![Screenshot 1](images/photo_2026-12-01_18-07-42.jpg)
 
-![Dashboard Screenshot 3](images/photo_2026-12-01_17-34-01.jpg)
+### Screenshot 2
+![Screenshot 2](images/photo_2026-12-01_18-09-02.jpg)
 
-![Dashboard Screenshot 4](images/photo_2026-12-01_17-34-28.jpg)
+### Screenshot 3
+![Screenshot 3](images/photo_2026-12-01_18-09-48.jpg)
 
-![Dashboard Screenshot 5](images/photo_2026-12-01_17-34-36.jpg)
+### Screenshot 4
+![Screenshot 4](images/photo_2026-12-01_18-11-31.jpg)
+
+### Screenshot 5
+![Screenshot 5](images/photo_2026-12-01_18-11-36.jpg)
