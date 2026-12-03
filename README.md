@@ -50,9 +50,6 @@ The dataset is stored in the `data/` folder as `retail_sales_dataset.csv`.
 
 ## 📸 Dashboard Screenshots
 
-### Dashboard Overview
-![Dashboard](images/dashboard.png)
-
 ### Screenshot 1
 ![Screenshot 1](images/photo_2026-12-01_18-07-42.jpg)
 
