@@ -1,4 +1,7 @@
 # Retail Sales Executive BI Dashboard
+## 🚀 Live Demo
+
+[https://retailbidashboard-ntkvgthcbx96l752qbqph3.streamlit.app/)
 
 ## Project Overview
 An interactive Business Intelligence dashboard built using Python, Streamlit, Pandas, and Plotly to analyze retail sales performance.
